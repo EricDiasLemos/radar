@@ -136,7 +136,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "da9f611c135204f7",
@@ -274,7 +274,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "9ae1438d456c50d8",
@@ -411,7 +411,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "0526892fe6f50daa",
@@ -549,7 +549,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "ac5a1722a0111efe",
@@ -687,7 +687,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "1b11ab7a7b2225f0",
@@ -963,7 +963,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "fb7995fc604339d4",
@@ -1100,7 +1100,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "5696a0aa5c664d75",
@@ -1240,7 +1240,7 @@
         "gcp"
       ],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "26d09c1c43e69e4d",
@@ -1378,7 +1378,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "4d6bedeb24327563",
@@ -1933,7 +1933,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "16467be23ea6e32d",
@@ -2071,7 +2071,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "b321d2b755406c55",
@@ -2209,7 +2209,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "1cec3d1a5a279de9",
@@ -2347,7 +2347,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "08629c51e986c861",
@@ -2484,7 +2484,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "cd9e629fa91edbdc",
@@ -3196,149 +3196,7 @@
       "target_company": false,
       "priority_skills": [],
       "last_seen_at": "2026-10-14T15:45:27.860377+00:00",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
-    },
-    {
-      "id": "f8ef9aa76e6b0732",
-      "title": "Analista de Infraestrutura Pleno (Sustentação Cloud | AWS & Azure)",
-      "company": "Stoque",
-      "location": "Belo Horizonte, MG",
-      "salary": "",
-      "description": "",
-      "url": "https://br.linkedin.com/jobs/view/analista-de-infraestrutura-pleno-sustenta%C3%A7%C3%A3o-cloud-aws-azure-at-stoque-4475982706",
-      "source": "LinkedIn",
-      "published_at": "2026-10-08",
-      "found_at": "2026-10-14T15:43:53.029208+00:00",
-      "score": 60,
-      "score_breakdown": {
-        "skills": 4,
-        "location": 20,
-        "level": 15,
-        "keywords": 6,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 0,
-        "title": 10
-      },
-      "skills_match": [
-        "aws",
-        "azure"
-      ],
-      "skills_gap": [
-        "aks",
-        "alertmanager",
-        "ansible",
-        "api",
-        "app engine",
-        "argocd",
-        "azure devops",
-        "bash",
-        "bgp",
-        "bigquery",
-        "blue green",
-        "blue-green",
-        "canary",
-        "ci/cd",
-        "circleci",
-        "cisco",
-        "cloud functions",
-        "cloud run",
-        "cloud sql",
-        "cloud storage",
-        "cloudflare",
-        "cloudformation",
-        "cloudwatch",
-        "compute engine",
-        "datadog",
-        "devsecops",
-        "dns",
-        "docker",
-        "docker compose",
-        "docker-compose",
-        "dynatrace",
-        "ebs",
-        "ec2",
-        "ecs",
-        "eks",
-        "elastic ip",
-        "elk",
-        "fastapi",
-        "firewall",
-        "flask",
-        "fortigate",
-        "gcp",
-        "git",
-        "gitea",
-        "github actions",
-        "gitlab ci",
-        "gitleaks",
-        "gitops",
-        "gke",
-        "google cloud",
-        "grafana",
-        "grafana loki",
-        "gunicorn",
-        "helm",
-        "huawei",
-        "iac",
-        "iam",
-        "infraestrutura como codigo",
-        "infrastructure as code",
-        "jenkins",
-        "k3s",
-        "kafka",
-        "kubernetes",
-        "lambda",
-        "linux",
-        "load balancer",
-        "loki",
-        "mikrotik",
-        "n8n",
-        "newrelic",
-        "nginx",
-        "olt",
-        "postgres",
-        "postgresql",
-        "prometheus",
-        "proxmox",
-        "pulumi",
-        "python",
-        "rabbitmq",
-        "rds",
-        "redis",
-        "rest",
-        "rollback",
-        "route53",
-        "s3",
-        "security groups",
-        "shell",
-        "sonarqube",
-        "systemd",
-        "terraform",
-        "trivy",
-        "vault",
-        "vlan",
-        "vmware",
-        "vpc",
-        "vpn",
-        "wireguard",
-        "zabbix",
-        "zero downtime",
-        "zero-downtime"
-      ],
-      "fit_level": "medio",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": null,
-      "valid_through": null,
-      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQGrWes1RZiZoA/company-logo_100_100/B4DZyuTZ_uKYAQ-/0/1772450849176/stoque_logo?e=2147483647&v=beta&t=Aq8IceQ0wWYxpyicgqTj6tgMOFviHkJsfBwTbfZ3yUc",
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [],
-      "last_seen_at": "2026-10-20T15:36:26.627482+00:00",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "80276acdfa5b9b69",
@@ -3904,288 +3762,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
-    },
-    {
-      "id": "40301aae370d5ff4",
-      "title": "Analista DevOps",
-      "company": "Jobbol",
-      "location": "Belo Horizonte, MG",
-      "salary": "",
-      "description": "Prestadora de Serviços em Consultoria Empresarial busca profissional Analista DevOps em Belo Horizonte. Responsabilidades Apoiar a automação de processos de integração e entrega de aplicações. Acompanhar a disponibilidade dos ambientes e colaborar na identificação de falhas operacionais. Dar suporte às equipes técnicas na padronização de rotinas de implantação e manutenção de sistemas. Registrar e acompanhar demandas relacionadas à infraestrutura e aos serviços de tecnologia. Atuações anteriores em Engenheiro DevOps, Especialista em DevOps, Analista de Infraestrutura DevOps ou Consultor DevOps podem indicar afinidade com algumas das atividades desta posição. Requisitos Desejáveis Escolaridade: Ensino superior completo Experiência: Necessário experiência Remuneração e Benefícios Salário: Faixa salarial será informada na entrevista. Benefícios a combinar Informações Adicionais Contrato: Home Office. Modalidade 100% remota. Candidatos de Nova Lima, Sabará, Contagem ou Raposos também são considerados para esta vaga. Período: Tempo Integral Jornada: A combinar Show more Show less",
-      "url": "https://br.linkedin.com/jobs/view/analista-devops-at-jobbol-4487211403",
-      "source": "LinkedIn",
-      "published_at": "2026-11-04",
-      "found_at": "2026-11-04T18:29:42.302660+00:00",
-      "score": 55,
-      "score_breakdown": {
-        "skills": 0,
-        "location": 20,
-        "level": 10,
-        "keywords": 10,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 0,
-        "title": 10
-      },
-      "skills_match": [],
-      "skills_gap": [
-        "aks",
-        "alertmanager",
-        "ansible",
-        "api",
-        "app engine",
-        "argocd",
-        "aws",
-        "azure",
-        "azure devops",
-        "bash",
-        "bgp",
-        "bigquery",
-        "blue green",
-        "blue-green",
-        "canary",
-        "ci/cd",
-        "circleci",
-        "cisco",
-        "cloud functions",
-        "cloud run",
-        "cloud sql",
-        "cloud storage",
-        "cloudflare",
-        "cloudformation",
-        "cloudwatch",
-        "compute engine",
-        "datadog",
-        "devsecops",
-        "dns",
-        "docker",
-        "docker compose",
-        "docker-compose",
-        "dynatrace",
-        "ebs",
-        "ec2",
-        "ecs",
-        "eks",
-        "elastic ip",
-        "elk",
-        "fastapi",
-        "firewall",
-        "flask",
-        "fortigate",
-        "gcp",
-        "git",
-        "gitea",
-        "github actions",
-        "gitlab ci",
-        "gitleaks",
-        "gitops",
-        "gke",
-        "google cloud",
-        "grafana",
-        "grafana loki",
-        "gunicorn",
-        "helm",
-        "huawei",
-        "iac",
-        "iam",
-        "infraestrutura como codigo",
-        "infrastructure as code",
-        "jenkins",
-        "k3s",
-        "kafka",
-        "kubernetes",
-        "lambda",
-        "linux",
-        "load balancer",
-        "loki",
-        "mikrotik",
-        "n8n",
-        "newrelic",
-        "nginx",
-        "olt",
-        "postgres",
-        "postgresql",
-        "prometheus",
-        "proxmox",
-        "pulumi",
-        "python",
-        "rabbitmq",
-        "rds",
-        "redis",
-        "rest",
-        "rollback",
-        "route53",
-        "s3",
-        "security groups",
-        "shell",
-        "sonarqube",
-        "systemd",
-        "terraform",
-        "trivy",
-        "vault",
-        "vlan",
-        "vmware",
-        "vpc",
-        "vpn",
-        "wireguard",
-        "zabbix",
-        "zero downtime",
-        "zero-downtime"
-      ],
-      "fit_level": "medio",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": null,
-      "valid_through": "2026-12-04T17:14:44.000Z",
-      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEUwreILeGS7Q/company-logo_100_100/B4DZ5wJQzAG4AM-/0/1779997937122/jobbol_empregos_logo?e=2147483647&v=beta&t=47i8HzJ8kSKiMu7089w8KVQJJkXRPs0z7qrtMet3AcA",
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
-    },
-    {
-      "id": "e7e43516d263be39",
-      "title": "Analista de Infraestrutura e Suporte Pleno",
-      "company": "Loovi",
-      "location": "Belo Horizonte e Região",
-      "salary": "",
-      "description": "Quem Somos Somos a Loovi, a empresa de seguro auto que mais cresce no Brasil e a nº 1 no digital. Nossa missão é democratizar o acesso ao seguro de automóveis, utilizando tecnologia, inovação e foco no cliente para oferecer um seguro completo a preço mais acessível, de forma simples, rápida e eficiente. Com sede moderna no Global Tower, em Belo Horizonte, e uma cultura presencial de propósito, excelência e cuidado com as pessoas que nos coloca entre as melhores empresas para se trabalhar em Minas Gerais. Responsabilidades da função: Redes e segurança Administrar o firewall Fortigate: políticas, VPNs e regras de acesso. Fazer a manutenção preventiva e corretiva de switches, roteadores, firewalls e access points. Monitorar a rede e os serviços com Zabbix e agir antes que o problema chegue ao usuário. Implementar as políticas de segurança da informação definidas com Governança, incluindo LGPD. Uso de IA para análise de logs e comportamento de sistemas. Suporte e atendimento Atender chamados remotos e presenciais com agilidade e registro do que foi feito. Fazer troubleshooting de estações, servidores, rede e acessos. Escrever e manter procedimentos para os problemas recorrentes. Identidade e ambiente de trabalho Administrar Active Directory, DNS e ADFS: contas, grupos, permissões e acessos. Administrar Google Workspace e/ou Office 365. Conduzir a entrada e a saída de colaboradores no que diz respeito a acessos e equipamentos. Nuvem e governança Acompanhar recursos, custos, tags e backups na AWS junto com o time de DevOps. Manter o inventário de ativos e a documentação da rede atualizados. Esperamos que você tenha: Ensino superior completo ou em andamento em Tecnologia da Informação ou áreas correlatas. Experiência mínima de 2 anos em infraestrutura de TI ou suporte em ambiente corporativo. Conhecimento prático em redes, incluindo modelo OSI, VLANs, roteamento e interpretação de diagramas de rede. Experiência com configuração de firewalls e VPNs, preferencialmente Fortigate. Conhecimento em administração de Windows Server, Active Directory e DNS. Conhecimento em sistemas operacionais para estações de trabalho e servidores (Windows e Linux). Boa comunicação e perfil resolutivo, com interesse em atender pessoas e solucionar problemas, além das questões técnicas. Facilidade na gestão de relacionamento com fornecedores e parceiros. Show more Show less",
-      "url": "https://br.linkedin.com/jobs/view/analista-de-infraestrutura-e-suporte-pleno-at-loovi-4487205034",
-      "source": "LinkedIn",
-      "published_at": "2026-11-04",
-      "found_at": "2026-11-04T18:30:14.450673+00:00",
-      "score": 71,
-      "score_breakdown": {
-        "skills": 13,
-        "location": 20,
-        "level": 15,
-        "keywords": 8,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 0,
-        "title": 10
-      },
-      "skills_match": [
-        "aws",
-        "dns",
-        "firewall",
-        "fortigate",
-        "linux",
-        "zabbix"
-      ],
-      "skills_gap": [
-        "aks",
-        "alertmanager",
-        "ansible",
-        "api",
-        "app engine",
-        "argocd",
-        "azure",
-        "azure devops",
-        "bash",
-        "bgp",
-        "bigquery",
-        "blue green",
-        "blue-green",
-        "canary",
-        "ci/cd",
-        "circleci",
-        "cisco",
-        "cloud functions",
-        "cloud run",
-        "cloud sql",
-        "cloud storage",
-        "cloudflare",
-        "cloudformation",
-        "cloudwatch",
-        "compute engine",
-        "datadog",
-        "devsecops",
-        "docker",
-        "docker compose",
-        "docker-compose",
-        "dynatrace",
-        "ebs",
-        "ec2",
-        "ecs",
-        "eks",
-        "elastic ip",
-        "elk",
-        "fastapi",
-        "flask",
-        "gcp",
-        "git",
-        "gitea",
-        "github actions",
-        "gitlab ci",
-        "gitleaks",
-        "gitops",
-        "gke",
-        "google cloud",
-        "grafana",
-        "grafana loki",
-        "gunicorn",
-        "helm",
-        "huawei",
-        "iac",
-        "iam",
-        "infraestrutura como codigo",
-        "infrastructure as code",
-        "jenkins",
-        "k3s",
-        "kafka",
-        "kubernetes",
-        "lambda",
-        "load balancer",
-        "loki",
-        "mikrotik",
-        "n8n",
-        "newrelic",
-        "nginx",
-        "olt",
-        "postgres",
-        "postgresql",
-        "prometheus",
-        "proxmox",
-        "pulumi",
-        "python",
-        "rabbitmq",
-        "rds",
-        "redis",
-        "rest",
-        "rollback",
-        "route53",
-        "s3",
-        "security groups",
-        "shell",
-        "sonarqube",
-        "systemd",
-        "terraform",
-        "trivy",
-        "vault",
-        "vlan",
-        "vmware",
-        "vpc",
-        "vpn",
-        "wireguard",
-        "zero downtime",
-        "zero-downtime"
-      ],
-      "fit_level": "alto",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": null,
-      "valid_through": "2026-12-04T00:51:48.000Z",
-      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHu1xrACB-zoQ/company-logo_100_100/B4DZ.4UUxYIoAI-/0/1785503764137/loovibrasil_logo?e=2147483647&v=beta&t=1RJw-ZrSoi0t3WemRrqTyT_S5hNz4Ro42HaMur3WqZ0",
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "61eca31e602ac956",
@@ -4327,7 +3904,7 @@
       "target_company": false,
       "priority_skills": [],
       "last_seen_at": "2026-11-24T21:02:21.291334+00:00",
-      "verified_at": "2026-11-30T23:58:25.354610+00:00"
+      "verified_at": "2026-12-04T19:39:48.537166+00:00"
     },
     {
       "id": "e5ba1f4680d4eec0",
@@ -4755,7 +4332,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "f1932deb4bf72967",
@@ -4896,7 +4473,7 @@
       "title_class": "core",
       "target_company": true,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "f4de3d9d5e9b37fc",
@@ -5037,7 +4614,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "9552003238b70f82",
@@ -5178,7 +4755,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "144a41e0ec86d7a2",
@@ -5461,7 +5038,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "5d28905bde5d04bd",
@@ -5602,7 +5179,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "7474aae9532d9c0d",
@@ -5743,7 +5320,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "5fe92a07596cf8d4",
@@ -5884,7 +5461,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "5c724b7045102bf9",
@@ -6305,7 +5882,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "002dc298fd46d34a",
@@ -6446,7 +6023,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "cdf71b89b325e86a",
@@ -6728,7 +6305,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "7cafb85fe322441b",
@@ -7010,7 +6587,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "af2a16833ffd5dac",
@@ -7431,7 +7008,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "2b2096d31374a6c0",
@@ -7571,7 +7148,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
+      "last_seen_at": "2026-12-04T19:39:48.527749+00:00"
     },
     {
       "id": "4337ae34165a1ef8",
@@ -7714,11 +7291,11 @@
       "last_seen_at": "2026-12-03T13:10:58.305350+00:00"
     }
   ],
-  "last_updated": "2026-12-03T13:11:00.146394+00:00",
+  "last_updated": "2026-12-04T19:39:50.759358+00:00",
   "stats": {
-    "total": 55,
-    "alto_fit": 8,
-    "medio_fit": 31,
+    "total": 52,
+    "alto_fit": 7,
+    "medio_fit": 29,
     "baixo_fit": 16,
     "enviadas": 0
   }
