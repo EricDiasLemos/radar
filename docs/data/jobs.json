@@ -3765,7 +3765,7 @@
       "target_company": false,
       "priority_skills": [],
       "last_seen_at": "2026-11-24T21:02:21.291334+00:00",
-      "verified_at": "2026-12-18T16:40:09.567731+00:00"
+      "verified_at": "2026-12-22T17:54:03.704551+00:00"
     },
     {
       "id": "77eec0ba21d85ec8",
@@ -3905,7 +3905,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "144a41e0ec86d7a2",
@@ -4047,7 +4047,7 @@
       "target_company": false,
       "priority_skills": [],
       "last_seen_at": "2026-11-23T22:30:41.770288+00:00",
-      "verified_at": "2026-12-18T16:40:09.567731+00:00"
+      "verified_at": "2026-12-22T17:54:03.704551+00:00"
     },
     {
       "id": "7474aae9532d9c0d",
@@ -4330,7 +4330,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "cdf71b89b325e86a",
@@ -4612,7 +4612,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "7cafb85fe322441b",
@@ -4757,148 +4757,6 @@
       "verified_at": "2026-12-21T20:08:42.339616+00:00"
     },
     {
-      "id": "d128945ac99e4c3d",
-      "title": "Assistente de TI Infraestrutura",
-      "company": "Belmicro",
-      "location": "Contagem, MG",
-      "salary": "",
-      "description": "Estamos em busca de um profissional para integrar nosso time de Tecnologia da Informação! Principais Responsabilidades Prestar suporte técnico de nível 1 e 2 aos usuários, solucionando problemas relacionados a hardware, software, redes e sistemas operacionais. Realizar instalação, configuração e manutenção de computadores, notebooks, impressoras e demais equipamentos. Administrar contas de usuários, permissões de acesso e grupos no Active Directory. Apoiar a administração e manutenção de servidores Windows e ambientes de rede. Monitorar a infraestrutura de TI, identificando falhas e atuando preventivamente para evitar indisponibilidades. Realizar configurações e troubleshooting de redes, switches, roteadores, pontos de acesso e conexões. Apoiar rotinas de backup, atualização de sistemas e políticas de segurança da informação. Gerenciar chamados técnicos, documentando incidentes, soluções e procedimentos. Apoiar projetos de infraestrutura, melhorias tecnológicas e implantação de novos recursos. Acompanhar fornecedores e prestadores de serviços relacionados à infraestrutura de TI. Requisitos Ensino superior em andamento em Tecnologia da Informação, Redes de Computadores, Sistemas de Informação ou áreas correlatas. Experiência prévia com suporte técnico e infraestrutura de TI. Conhecimento em Windows, Windows Server e Active Directory. Conhecimento em redes TCP/IP, DNS, DHCP e VPN. Experiência com manutenção de computadores e configuração de equipamentos. Conhecimento em ferramentas de acesso remoto e gerenciamento de chamados. Será Um Diferencial Conhecimento em virtualização, Microsoft 365 e ferramentas de monitoramento. Experiência com rotinas de backup e segurança da informação. Show more Show less",
-      "url": "https://br.linkedin.com/jobs/view/assistente-de-ti-infraestrutura-at-belmicro-4493094173",
-      "source": "LinkedIn",
-      "published_at": "2026-11-24",
-      "found_at": "2026-11-25T20:24:24.676109+00:00",
-      "score": 55,
-      "score_breakdown": {
-        "skills": 4,
-        "location": 20,
-        "level": 10,
-        "keywords": 6,
-        "salary": 5,
-        "target_company": 0,
-        "priority_skills": 0,
-        "title": 10
-      },
-      "skills_match": [
-        "dns",
-        "vpn"
-      ],
-      "skills_gap": [
-        "aks",
-        "alertmanager",
-        "ansible",
-        "api",
-        "app engine",
-        "argocd",
-        "aws",
-        "azure",
-        "azure devops",
-        "bash",
-        "bgp",
-        "bigquery",
-        "blue green",
-        "blue-green",
-        "canary",
-        "ci/cd",
-        "circleci",
-        "cisco",
-        "cloud functions",
-        "cloud run",
-        "cloud sql",
-        "cloud storage",
-        "cloudflare",
-        "cloudformation",
-        "cloudwatch",
-        "compute engine",
-        "datadog",
-        "devsecops",
-        "docker",
-        "docker compose",
-        "docker-compose",
-        "dynatrace",
-        "ebs",
-        "ec2",
-        "ecs",
-        "eks",
-        "elastic ip",
-        "elk",
-        "fastapi",
-        "firewall",
-        "flask",
-        "fortigate",
-        "gcp",
-        "git",
-        "gitea",
-        "github actions",
-        "gitlab ci",
-        "gitleaks",
-        "gitops",
-        "gke",
-        "google cloud",
-        "grafana",
-        "grafana loki",
-        "gunicorn",
-        "helm",
-        "huawei",
-        "iac",
-        "iam",
-        "infraestrutura como codigo",
-        "infrastructure as code",
-        "jenkins",
-        "k3s",
-        "kafka",
-        "kubernetes",
-        "lambda",
-        "linux",
-        "load balancer",
-        "loki",
-        "mikrotik",
-        "n8n",
-        "newrelic",
-        "nginx",
-        "olt",
-        "postgres",
-        "postgresql",
-        "prometheus",
-        "proxmox",
-        "pulumi",
-        "python",
-        "rabbitmq",
-        "rds",
-        "redis",
-        "rest",
-        "rollback",
-        "route53",
-        "s3",
-        "security groups",
-        "shell",
-        "sonarqube",
-        "systemd",
-        "terraform",
-        "trivy",
-        "vault",
-        "vlan",
-        "vmware",
-        "vpc",
-        "wireguard",
-        "zabbix",
-        "zero downtime",
-        "zero-downtime"
-      ],
-      "fit_level": "medio",
-      "status": "nova",
-      "applied_at": null,
-      "cover_letter": null,
-      "contact_email": null,
-      "recruiter": null,
-      "valid_through": "2026-12-25T04:44:49.000Z",
-      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQHb_oj0BaNktA/company-logo_100_100/company-logo_100_100/0/1700846119673/belmicro_logo?e=2147483647&v=beta&t=sr8MOBCHb_zcPoaLZe85JydlbUpmhcKg9LQIlVjZ-jM",
-      "title_class": "core",
-      "target_company": false,
-      "priority_skills": [],
-      "last_seen_at": "2026-12-11T04:14:36.773175+00:00",
-      "verified_at": "2026-12-17T17:08:52.140704+00:00"
-    },
-    {
       "id": "af2a16833ffd5dac",
       "title": "Analista de infraestrutura",
       "company": "Fiscal.io | Gestão de Documentos Fiscais",
@@ -5037,7 +4895,7 @@
       "target_company": false,
       "priority_skills": [],
       "last_seen_at": "2026-11-27T19:51:31.857946+00:00",
-      "verified_at": "2026-12-17T17:08:52.140704+00:00"
+      "verified_at": "2026-12-22T17:54:03.704551+00:00"
     },
     {
       "id": "2b2096d31374a6c0",
@@ -5318,7 +5176,8 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-18T16:40:09.561721+00:00"
+      "last_seen_at": "2026-12-18T16:40:09.561721+00:00",
+      "verified_at": "2026-12-22T17:54:03.704551+00:00"
     },
     {
       "id": "5f6465f0a4506585",
@@ -5599,7 +5458,7 @@
       "target_company": false,
       "priority_skills": [],
       "last_seen_at": "2026-12-08T22:16:44.761784+00:00",
-      "verified_at": "2026-12-18T16:40:09.567731+00:00"
+      "verified_at": "2026-12-22T17:54:03.704551+00:00"
     },
     {
       "id": "8f5a844ef5788546",
@@ -6027,7 +5886,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "7d9c848136bde741",
@@ -6168,7 +6027,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "01a799c8a3470021",
@@ -6309,7 +6168,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "1f88f3d7a10fdecf",
@@ -6449,7 +6308,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-18T16:40:09.561721+00:00",
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00",
       "verified_at": "2026-12-21T20:08:42.339616+00:00"
     },
     {
@@ -6590,7 +6449,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "4e161cd6315a1317",
@@ -6730,7 +6589,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "816f410daaed8e7c",
@@ -6871,7 +6730,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "5d744002c6187ebd",
@@ -7011,7 +6870,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "6d7eba753e1fad43",
@@ -7151,7 +7010,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "d0a42a5fe94d835c",
@@ -7292,7 +7151,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "624d969a65e32261",
@@ -7432,7 +7291,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     },
     {
       "id": "920c042d36afac6e",
@@ -7719,10 +7578,150 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-21T20:08:42.325619+00:00"
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
+    },
+    {
+      "id": "b577b4bbc234e009",
+      "title": "ANALISTA DE INFRAESTRUTURA PLENO - CONTAGEM",
+      "company": "Della Volpe Transportes",
+      "location": "Contagem, MG",
+      "salary": "",
+      "description": "",
+      "url": "https://br.linkedin.com/jobs/view/analista-de-infraestrutura-pleno-contagem-at-della-volpe-transportes-4503126916",
+      "source": "LinkedIn",
+      "published_at": "2026-12-21",
+      "found_at": "2026-12-22T17:52:42.965378+00:00",
+      "score": 54,
+      "score_breakdown": {
+        "skills": 0,
+        "location": 20,
+        "level": 15,
+        "keywords": 4,
+        "salary": 5,
+        "target_company": 0,
+        "priority_skills": 0,
+        "title": 10
+      },
+      "skills_match": [],
+      "skills_gap": [
+        "aks",
+        "alertmanager",
+        "ansible",
+        "api",
+        "app engine",
+        "argocd",
+        "aws",
+        "azure",
+        "azure devops",
+        "bash",
+        "bgp",
+        "bigquery",
+        "blue green",
+        "blue-green",
+        "canary",
+        "ci/cd",
+        "circleci",
+        "cisco",
+        "cloud functions",
+        "cloud run",
+        "cloud sql",
+        "cloud storage",
+        "cloudflare",
+        "cloudformation",
+        "cloudwatch",
+        "compute engine",
+        "datadog",
+        "devsecops",
+        "dns",
+        "docker",
+        "docker compose",
+        "docker-compose",
+        "dynatrace",
+        "ebs",
+        "ec2",
+        "ecs",
+        "eks",
+        "elastic ip",
+        "elk",
+        "fastapi",
+        "firewall",
+        "flask",
+        "fortigate",
+        "gcp",
+        "git",
+        "gitea",
+        "github actions",
+        "gitlab ci",
+        "gitleaks",
+        "gitops",
+        "gke",
+        "google cloud",
+        "grafana",
+        "grafana loki",
+        "gunicorn",
+        "helm",
+        "huawei",
+        "iac",
+        "iam",
+        "infraestrutura como codigo",
+        "infrastructure as code",
+        "jenkins",
+        "k3s",
+        "kafka",
+        "kubernetes",
+        "lambda",
+        "linux",
+        "load balancer",
+        "loki",
+        "mikrotik",
+        "n8n",
+        "newrelic",
+        "nginx",
+        "olt",
+        "postgres",
+        "postgresql",
+        "prometheus",
+        "proxmox",
+        "pulumi",
+        "python",
+        "rabbitmq",
+        "rds",
+        "redis",
+        "rest",
+        "rollback",
+        "route53",
+        "s3",
+        "security groups",
+        "shell",
+        "sonarqube",
+        "systemd",
+        "terraform",
+        "trivy",
+        "vault",
+        "vlan",
+        "vmware",
+        "vpc",
+        "vpn",
+        "wireguard",
+        "zabbix",
+        "zero downtime",
+        "zero-downtime"
+      ],
+      "fit_level": "medio",
+      "status": "nova",
+      "applied_at": null,
+      "cover_letter": null,
+      "contact_email": null,
+      "recruiter": null,
+      "valid_through": null,
+      "company_logo": "https://media.licdn.com/dms/image/v2/C4D0BAQGkJSHVDnS0RA/company-logo_100_100/company-logo_100_100/0/1630530813633/della_volpe_transportes_logo?e=2147483647&v=beta&t=JqydUjdU2fywQm3B3KFLnrMBQtgPxU99eWVWOCW6l9o",
+      "title_class": "core",
+      "target_company": false,
+      "priority_skills": [],
+      "last_seen_at": "2026-12-22T17:54:03.697790+00:00"
     }
   ],
-  "last_updated": "2026-12-21T20:08:47.175443+00:00",
+  "last_updated": "2026-12-22T17:54:05.321128+00:00",
   "stats": {
     "total": 55,
     "alto_fit": 4,
