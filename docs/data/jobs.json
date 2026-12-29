@@ -136,7 +136,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "da9f611c135204f7",
@@ -274,7 +274,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "9ae1438d456c50d8",
@@ -411,7 +411,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "0526892fe6f50daa",
@@ -549,7 +549,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "ac5a1722a0111efe",
@@ -687,7 +687,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "1b11ab7a7b2225f0",
@@ -963,7 +963,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "fb7995fc604339d4",
@@ -1100,7 +1100,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "5696a0aa5c664d75",
@@ -1240,7 +1240,7 @@
         "gcp"
       ],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "26d09c1c43e69e4d",
@@ -1378,7 +1378,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "4d6bedeb24327563",
@@ -1516,7 +1516,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "9846840c4d2d9425",
@@ -1654,7 +1654,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "17f965bf47206c65",
@@ -1795,7 +1795,7 @@
         "google cloud"
       ],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "4b7a457739687728",
@@ -1933,7 +1933,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "16467be23ea6e32d",
@@ -2071,7 +2071,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "b321d2b755406c55",
@@ -2209,7 +2209,7 @@
       "target_company": false,
       "priority_skills": [],
       "title_class": "core",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "1cec3d1a5a279de9",
@@ -4187,7 +4187,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     },
     {
       "id": "cdf71b89b325e86a",
@@ -4751,7 +4751,7 @@
       "title_class": "core",
       "target_company": true,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00",
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00",
       "verified_at": "2026-12-25T17:32:32.085487+00:00"
     },
     {
@@ -5039,7 +5039,7 @@
       "target_company": false,
       "priority_skills": [],
       "last_seen_at": "2026-12-08T00:24:01.234267+00:00",
-      "verified_at": "2026-12-25T17:32:32.085487+00:00"
+      "verified_at": "2026-12-29T18:38:05.065043+00:00"
     },
     {
       "id": "aca558e4e1574e19",
@@ -5180,7 +5180,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     },
     {
       "id": "7d9c848136bde741",
@@ -5321,7 +5321,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     },
     {
       "id": "01a799c8a3470021",
@@ -5462,7 +5462,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     },
     {
       "id": "1f88f3d7a10fdecf",
@@ -5602,7 +5602,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00",
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00",
       "verified_at": "2026-12-21T20:08:42.339616+00:00"
     },
     {
@@ -5743,7 +5743,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     },
     {
       "id": "4e161cd6315a1317",
@@ -6025,7 +6025,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     },
     {
       "id": "6d7eba753e1fad43",
@@ -6165,7 +6165,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     },
     {
       "id": "d0a42a5fe94d835c",
@@ -6306,7 +6306,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     },
     {
       "id": "624d969a65e32261",
@@ -6446,7 +6446,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     },
     {
       "id": "b577b4bbc234e009",
@@ -6586,7 +6586,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     },
     {
       "id": "78d2a1a20135276a",
@@ -6726,7 +6726,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     },
     {
       "id": "805ae0e60963ffdc",
@@ -6867,7 +6867,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     },
     {
       "id": "9090fb8e4ac3a772",
@@ -7149,10 +7149,10 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-28T21:25:32.030891+00:00"
+      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
     }
   ],
-  "last_updated": "2026-12-28T21:25:35.937601+00:00",
+  "last_updated": "2026-12-29T18:38:07.069153+00:00",
   "stats": {
     "total": 51,
     "alto_fit": 3,
