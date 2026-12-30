@@ -4187,7 +4187,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
     },
     {
       "id": "cdf71b89b325e86a",
@@ -5180,7 +5180,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
     },
     {
       "id": "7d9c848136bde741",
@@ -5321,7 +5321,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
     },
     {
       "id": "01a799c8a3470021",
@@ -5462,7 +5462,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
     },
     {
       "id": "1f88f3d7a10fdecf",
@@ -5602,7 +5602,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00",
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00",
       "verified_at": "2026-12-21T20:08:42.339616+00:00"
     },
     {
@@ -5743,7 +5743,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
     },
     {
       "id": "4e161cd6315a1317",
@@ -6025,7 +6025,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
     },
     {
       "id": "6d7eba753e1fad43",
@@ -6165,7 +6165,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
     },
     {
       "id": "d0a42a5fe94d835c",
@@ -6306,7 +6306,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
     },
     {
       "id": "624d969a65e32261",
@@ -6586,7 +6586,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
     },
     {
       "id": "78d2a1a20135276a",
@@ -6726,7 +6726,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
     },
     {
       "id": "805ae0e60963ffdc",
@@ -6867,7 +6867,7 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
     },
     {
       "id": "9090fb8e4ac3a772",
@@ -7149,15 +7149,155 @@
       "title_class": "core",
       "target_company": false,
       "priority_skills": [],
-      "last_seen_at": "2026-12-29T18:38:05.060784+00:00"
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
+    },
+    {
+      "id": "08ecf4490ebead85",
+      "title": "Engenheiro de Plataforma de Ti",
+      "company": "Jobbol",
+      "location": "Belo Horizonte, MG",
+      "salary": "",
+      "description": "",
+      "url": "https://br.linkedin.com/jobs/view/engenheiro-de-plataforma-de-ti-at-jobbol-4503791106",
+      "source": "LinkedIn",
+      "published_at": "2026-12-17",
+      "found_at": "2026-12-30T23:13:27.938645+00:00",
+      "score": 49,
+      "score_breakdown": {
+        "skills": 0,
+        "location": 20,
+        "level": 10,
+        "keywords": 4,
+        "salary": 5,
+        "target_company": 0,
+        "priority_skills": 0,
+        "title": 10
+      },
+      "skills_match": [],
+      "skills_gap": [
+        "aks",
+        "alertmanager",
+        "ansible",
+        "api",
+        "app engine",
+        "argocd",
+        "aws",
+        "azure",
+        "azure devops",
+        "bash",
+        "bgp",
+        "bigquery",
+        "blue green",
+        "blue-green",
+        "canary",
+        "ci/cd",
+        "circleci",
+        "cisco",
+        "cloud functions",
+        "cloud run",
+        "cloud sql",
+        "cloud storage",
+        "cloudflare",
+        "cloudformation",
+        "cloudwatch",
+        "compute engine",
+        "datadog",
+        "devsecops",
+        "dns",
+        "docker",
+        "docker compose",
+        "docker-compose",
+        "dynatrace",
+        "ebs",
+        "ec2",
+        "ecs",
+        "eks",
+        "elastic ip",
+        "elk",
+        "fastapi",
+        "firewall",
+        "flask",
+        "fortigate",
+        "gcp",
+        "git",
+        "gitea",
+        "github actions",
+        "gitlab ci",
+        "gitleaks",
+        "gitops",
+        "gke",
+        "google cloud",
+        "grafana",
+        "grafana loki",
+        "gunicorn",
+        "helm",
+        "huawei",
+        "iac",
+        "iam",
+        "infraestrutura como codigo",
+        "infrastructure as code",
+        "jenkins",
+        "k3s",
+        "kafka",
+        "kubernetes",
+        "lambda",
+        "linux",
+        "load balancer",
+        "loki",
+        "mikrotik",
+        "n8n",
+        "newrelic",
+        "nginx",
+        "olt",
+        "postgres",
+        "postgresql",
+        "prometheus",
+        "proxmox",
+        "pulumi",
+        "python",
+        "rabbitmq",
+        "rds",
+        "redis",
+        "rest",
+        "rollback",
+        "route53",
+        "s3",
+        "security groups",
+        "shell",
+        "sonarqube",
+        "systemd",
+        "terraform",
+        "trivy",
+        "vault",
+        "vlan",
+        "vmware",
+        "vpc",
+        "vpn",
+        "wireguard",
+        "zabbix",
+        "zero downtime",
+        "zero-downtime"
+      ],
+      "fit_level": "baixo",
+      "status": "nova",
+      "applied_at": null,
+      "cover_letter": null,
+      "contact_email": null,
+      "recruiter": null,
+      "valid_through": null,
+      "company_logo": "https://media.licdn.com/dms/image/v2/D4D0BAQEUwreILeGS7Q/company-logo_100_100/B4DZ5wJQzAG4AM-/0/1779997937122/jobbol_empregos_logo?e=2147483647&v=beta&t=47i8HzJ8kSKiMu7089w8KVQJJkXRPs0z7qrtMet3AcA",
+      "title_class": "core",
+      "target_company": false,
+      "priority_skills": [],
+      "last_seen_at": "2026-12-30T23:14:27.366023+00:00"
     }
   ],
-  "last_updated": "2026-12-29T18:38:07.069153+00:00",
+  "last_updated": "2026-12-30T23:14:27.371312+00:00",
   "stats": {
-    "total": 51,
+    "total": 52,
     "alto_fit": 3,
     "medio_fit": 30,
-    "baixo_fit": 18,
+    "baixo_fit": 19,
     "enviadas": 0
   }
 }
